@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Botarot",
+    "slug": "botarot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "botarot",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.botarot.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      },
+      "package": "com.botarot.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      ["expo-router", { "root": "src" }],
+      "expo-camera",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
